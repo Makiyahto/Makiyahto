@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey, I'm Jahrie 👋
 
-<!--
-**Makiyahto/Makiyahto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **BSIT Student | Aspiring Software Developer**
 
-Here are some ideas to get you started:
+I enjoy building things, solving problems, and turning ideas into useful applications. Always learning, always building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Stack
+`HTML` `CSS` `JavaScript` `Python` `Java` `Git` `GitHub`
+
+### 🚀 Currently
+- 🌱 Learning software development and backend technologies.
+- 🛠️ Building projects that solve real-world problems.
+- 🎯 Focused on writing better, cleaner, and more efficient code.
+
+### 📊 A Little More About Me
+- 🎓 Bachelor of Science in Information Technology
+- 💡 Interested in software engineering and web development.
+- ☕ Powered by curiosity and a lot of debugging.
+
+---
+
+*"Build. Break. Learn. Repeat."*
